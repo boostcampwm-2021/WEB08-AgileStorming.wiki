@@ -10,7 +10,7 @@
 <a href="https://github.com/boostcampwm-2021/web08/wiki/Issue">Issue</a>
 </ul>
 <ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/Commit-Rule">Commit Rule</a>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Commit-Rule">Commit</a>
 </ul>
 <ul>
 <a href="https://github.com/boostcampwm-2021/web08/wiki/Pull-Request">Pull Request</a>
