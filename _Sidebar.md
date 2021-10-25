@@ -6,6 +6,9 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/web08/wiki/Commit-Rule">Commit Rule</a>
 </ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Pull-Request">Pull Request</a>
+</ul>
 <h2>📜 작업기록</h2>
 <ul>
 </ul>
