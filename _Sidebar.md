@@ -16,7 +16,7 @@
 <a href="https://github.com/boostcampwm-2021/web08/wiki/Pull-Request">Pull Request</a>
 </ul>
 <ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/Branch-%EC%A0%84%EB%9E%B5">Branch</a>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Branch">Branch</a>
 </ul>
 <h2>📜 스프린트</h2>
 <h2>🌞 팀 회고</h2>
