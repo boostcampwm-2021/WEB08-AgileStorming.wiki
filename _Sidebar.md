@@ -2,6 +2,8 @@
 <h2> 🔒규칙 </h2>
 <ul>
 <a href="https://github.com/boostcampwm-2021/web08/wiki/Naming-Convention">Naming Convention</a>
+</ul>
+<ul>
 <a href="https://github.com/boostcampwm-2021/web08/wiki/Commit-Rule">Commit Rule</a>
 </ul>
 <h2>📜 작업기록</h2>
