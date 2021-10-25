@@ -7,13 +7,13 @@
 <a href="https://github.com/boostcampwm-2021/web08/wiki/Naming-Convention">Naming Convention</a>
 </ul>
 <ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/Issue">Issue</a>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Issue-Rule">Issue</a>
 </ul>
 <ul>
 <a href="https://github.com/boostcampwm-2021/web08/wiki/Commit-Rule">Commit</a>
 </ul>
 <ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/Pull-Request">Pull Request</a>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Pull-Request-Rule">Pull Request</a>
 </ul>
 <ul>
 <a href="https://github.com/boostcampwm-2021/web08/wiki/Branch">Branch</a>
