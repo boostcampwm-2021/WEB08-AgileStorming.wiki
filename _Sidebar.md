@@ -26,3 +26,9 @@
 <h2>
 <a href="https://docs.google.com/spreadsheets/d/1OVi6fjFgQ8Pn-q-Mb5ZRSB4xBjd0Dcyfu4gJRR42esU/edit">📝 백로그</a>
 </h2>
+<h2>
+<a href="https://www.mindmeister.com/ko/2067819219">💭 마인드맵</a>
+</h2>
+<h2>
+<a href="https://www.figma.com/file/2q8KexaWzWsfdptQfBviLX/AgileStorming">🎀 피그마</a>
+</h2>
