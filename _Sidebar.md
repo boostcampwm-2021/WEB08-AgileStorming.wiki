@@ -32,3 +32,6 @@
 <h2>
 <a href="https://www.figma.com/file/2q8KexaWzWsfdptQfBviLX/AgileStorming">🎀 피그마</a>
 </h2>
+<h2>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/ERD-Diagram">🛢 ERD Diagram</a>
+</h2>
