@@ -49,6 +49,10 @@
 <details>
 <summary>펼치기</summary>
 </details>
+<h2>💻 데모</h2>
+<details>
+<summary>펼치기</summary>
+</details>
 <h2>🌞 팀 회고</h2>
 <h2>
 <a href="https://www.notion.so/36ec8ce73fc843be9b17b5c1dd4bd119?v=ee373163f79f4de4ae7d310a0e9aa703">☀️ 일간 스크럼</a>
