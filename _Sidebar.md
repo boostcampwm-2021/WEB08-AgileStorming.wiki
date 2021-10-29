@@ -38,6 +38,12 @@
 <h2>💬 회의록</h2>
 <details>
 <summary>펼치기</summary>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B10-26%5D-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%ED%9A%8C%EC%9D%98">[10/26] 아이디어 회의</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B10-28%5D-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98">[10/28] 기획 회의</a>
+</ul>
 </details>
 <h2>💬 멘토링</h2>
 <details>
