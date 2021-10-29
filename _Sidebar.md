@@ -44,6 +44,12 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B10-28%5D-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98">[10/28] 기획 회의</a>
 </ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B10-29%5D-%EB%A7%B5-%EB%B3%80%ED%99%94-%ED%9D%90%EB%A6%84%EC%97%90-%EB%8C%80%ED%95%9C-%ED%9A%8C%EC%9D%98">[10/29] 맵 변화 흐름 회의</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B10-29%5D-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C-%ED%8C%8C%ED%8A%B8-%EB%B6%84%EB%B0%B0">[10/29] 개발문서 파트분배 회의</a>
+</ul>
 </details>
 <h2>💬 멘토링</h2>
 <details>
