@@ -48,6 +48,9 @@
 <h2>💬 멘토링</h2>
 <details>
 <summary>펼치기</summary>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B10-27%5D-%EB%A9%98%ED%86%A0%EB%A7%81">[10/27] 멘토링</a>
+</ul>
 </details>
 <h2>💻 데모</h2>
 <details>
