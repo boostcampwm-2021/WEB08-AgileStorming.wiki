@@ -49,6 +49,9 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%86%8C%EC%8B%B1-%EC%9B%90%EB%A6%AC%EC%99%80-%EA%B5%AC%ED%98%84-%EC%9A%94%EC%95%BD">이벤트 소싱 원리와 구현 요약</a>
 </ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/React-&-express-CI-CD-(with-Github-Action,-NginX,-Docker)">React & express CI/CD (with Github Action, NginX, Docker)</a>
+</ul>
 
 </details>
 <h2>📜 스프린트</h2>
