@@ -26,7 +26,8 @@
 - CI를 성공적으로 구현할 경우 애플리케이션에 대한 새로운 코드 변경 사항이 정기적으로 빌드 및 테스트되어 공유 리포지토리에 통합되므로 여러 개발자가 충돌할 수 있는 문제가 해결된다.
 - ex) 빌드 자동화, 유닛 및 통합 테스트 수행
 - CI의 전형적인 프로세스
-  ![CI의 전형적인 프로세스](https://user-images.githubusercontent.com/37368480/139687799-01bc4347-1954-4c0a-a17a-73aa2647253c.png)
+
+![CI의 전형적인 프로세스](https://user-images.githubusercontent.com/37368480/139687799-01bc4347-1954-4c0a-a17a-73aa2647253c.png)
 
 ### CD
 
@@ -37,7 +38,8 @@
 - 실제 사례에서 지속적 배포란 개발자가 애플리케이션에 변경 사항을 작성한 후 몇 분 이내에 자동화된 테스트를 통과하고 애플리케이션을 자동으로 실행할 수 있는 것을 의미한다.
 - ex) 애플리케이션을 프로덕션으로 릴리스하는 작업을 자동화
 - CI/CD 파이프라인
-  ![CI/CD 파이프라인](https://user-images.githubusercontent.com/37368480/139688524-e7382702-30a1-4b43-86a9-14d729b1ba67.png)
+
+![CI/CD 파이프라인](https://user-images.githubusercontent.com/37368480/139688524-e7382702-30a1-4b43-86a9-14d729b1ba67.png)
 
 ## Github Action
 
@@ -47,7 +49,8 @@
 - build, test, package, release, deploy 등 다양한 이벤트를 기반으로 직접 원하는 Workflow를 만들 수 있다.
 - Workflow는 Runners라고 불리는 Github에서 호스팅 하는 Linux, macOS, Windows 환경에서 실행된다. (사용자가 호스팅하는 환경에서 직접 구동시킬 수도 있다.)
 - Action Flow
-  ![Action Flow](https://user-images.githubusercontent.com/37368480/139702938-42492b1b-7d36-4b33-a726-988c85f06805.png)
+
+![Action Flow](https://user-images.githubusercontent.com/37368480/139702938-42492b1b-7d36-4b33-a726-988c85f06805.png)
 
 ### 장점
 
@@ -91,7 +94,7 @@ jobs:                                 # Job 설정
 ### 예제 Ncloud Object Storage에 업로드하기
 
 - 권한은 공개로 설정
-  ![CLI 사용 가이드](https://user-images.githubusercontent.com/37368480/139718567-6fcda002-6d7a-4558-b8f4-7b64926b1b5f.png)
+- ![CLI 사용 가이드](https://user-images.githubusercontent.com/37368480/139718567-6fcda002-6d7a-4558-b8f4-7b64926b1b5f.png)
 
 - [Object Storage CLI 사용 가이드](https://cli.ncloud-docs.com/docs/guide-objectstorage)
 
@@ -148,7 +151,7 @@ jobs:
 - 서버에 요청을 보내는 리버스 프록시 역할
 
   - 리버스 프록시이기에 보안, 로드밸런싱, 캐싱에 유용
-    ![리버스 프록시](https://user-images.githubusercontent.com/37368480/139732708-0f979e0f-30ac-4133-a6c5-2c9209cef5bc.png)
+  - ![리버스 프록시](https://user-images.githubusercontent.com/37368480/139732708-0f979e0f-30ac-4133-a6c5-2c9209cef5bc.png)
 
 - 설정 파일 양식이 간단해 많은 설정을 쉽게할 수 있음
 
@@ -189,13 +192,15 @@ location / {
 
 - 컨테이너 기반 가상화 도구
 - 다양한 프로그램, 실행환경을 컨테이너로 추상화하고 동일한 인터페이스를 제공하여 프로그램의 배포 및 관리를 단순하게 한다.
-  ![Docker Overview](https://user-images.githubusercontent.com/37368480/139734831-71de5817-2b02-4cea-92ee-828e95815960.png)
+
+![Docker Overview](https://user-images.githubusercontent.com/37368480/139734831-71de5817-2b02-4cea-92ee-828e95815960.png)
 
 ### 컨테이너란?
 
 - 컨테이너는 개별 소프트웨어의 실행에 필요한 실행환경을 독립적으로 운용할 수 있도록 확보해주는 운영체계 수준의 격리 기술이다.
 - VM에 비교하여 생각하면 쉬우며 VM과 달리 운영체제 수준에서 가상화를 실시해 VM보다 가볍고 메모리를 적게 차지한다는 장점이 있다.
-  ![VM vs Docker](https://user-images.githubusercontent.com/37368480/139734624-5d00d247-5f1b-4359-80b0-6bad4375caca.png)
+
+![VM vs Docker](https://user-images.githubusercontent.com/37368480/139734624-5d00d247-5f1b-4359-80b0-6bad4375caca.png)
 
 ### 이미지란?
 
@@ -203,7 +208,8 @@ location / {
 - 컨테이너는 이미지를 실행한 상태라고 볼 수 있고 추가되거나 변하는 값은 컨테이너에 저장된다.
 - 같은 이미지에서 여러 개의 컨테이너를 생성할 수 있다.
 - 이미지는 url방식으로 관리하며 태그를 붙일 수 있다. `ex) docker.io/library/ubuntu:14.04`
-  ![docker Image](https://user-images.githubusercontent.com/37368480/139735408-67294504-9084-40d3-a6cb-a961e5b184bd.png)
+
+![docker Image](https://user-images.githubusercontent.com/37368480/139735408-67294504-9084-40d3-a6cb-a961e5b184bd.png)
 
 ### Dockerfile
 
@@ -215,7 +221,8 @@ location / {
 
 - `docker run -p 80:5000 --name test centos:latest `명령어에서 앞의 80은 도커를 설치한 호스트의 80포트를, 컨테이너의 5000번 포트에 연결한다는 뜻
 - 외부에서 서버 80포트로 접근 -> 80포트는 컨테이너의 5000번 포트에 연결 -> 외부에서 80번 포트에 접속 = 컨테이너의 5000번 포트에 접속
-  ![Docker Port](https://user-images.githubusercontent.com/37368480/139737929-ec345386-1188-4a75-98f4-dc1aa764b2ee.png)
+
+![Docker Port](https://user-images.githubusercontent.com/37368480/139737929-ec345386-1188-4a75-98f4-dc1aa764b2ee.png)
 
 ### Docker 기본 명령어
 
@@ -239,7 +246,9 @@ location / {
 ### DockerFile 기본 명령어
 
 [참조](https://cultivo-hy.github.io/docker/image/usage/2019/03/14/Docker%EC%A0%95%EB%A6%AC/)
+
 ![Docker 명령어1](https://user-images.githubusercontent.com/37368480/139736690-b8f305f4-1c8a-4630-aebc-62ac6a42ad54.png)
+
 ![Docker 명령어2](https://user-images.githubusercontent.com/37368480/139736724-ce7770de-4eb3-4620-94da-fa1b37fab493.png)
 
 ### Dockerfile로 React + Nginx 이미지 만들기
