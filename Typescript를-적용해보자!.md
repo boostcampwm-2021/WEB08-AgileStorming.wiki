@@ -1,5 +1,8 @@
 작성자: 김유석
 
+타입스크립트는 JS를 사용하는 프론트, 백엔드 환경에서 필수적인 언어이다. 자바스크립트 기본 문법에 타입스크립트 문법을 추가해 자바스크립트와 100% 호환되고, 정적 타입의 컴파일 언어로서 런타임에서 오류를 발견할 수 있는 자바스크립트와 달리 코드 작성 단계에서 타입을 체크해 오류를 확인할 수 있고, 미리 타입을 결정하기 때문에 실행 속도가 매우 빠르다고 한다. 또한, 코드 자동완성과 작업과 동시에 디버깅이 가능해 생산성을 높일 수 있다. 그렇기 때문에 현업에서의 대형 프로젝트를 진행 함에 있어 타입스크립트는 반드시 필요할 것이다.
+
+사실, 우리 같은 작은 프로젝트에서도 크게 생산성이 향상되는 것은 기대하기 힘들고, 러닝커브 또한 거쳐야 하기 때문에 오히려 프로젝트 진행 속도는 느려질 것이다. 그럼에도 직접 타입스크립트를 써보며 장점을 부딪히며 느껴보고 경험해보는 것도 좋은 선택이라고 생각하기에 이번 프로젝트에 적용해보고자 한다.
 
 ## Typescript 설정
 
@@ -151,7 +154,81 @@
    rules 부분에 Lint할 조건들을 적어주면 된다고 적혀있지만 prettier config를 통해서 바로 formatting으로 해줄 수 있다고 한다.
 
 3. prettier 설정
+  1. 핵심 prettier 라이브러리인 **prettier**와
+   prettier와 충돌을 일으키는 ESLint 규칙들을 비활성화 시키는 config인 **eslint-config-prettier** 그리고
+   ESLint 규칙에 따라 작동하게 해주는 플러그인인 **eslint-plugin-prettier** 설치
 
+   ```shell
+   npm i -D prettier eslint-config-prettier eslint-plugin-prettier
+   ```
+
+   `.prettierrc.js`파일을 프로젝트 디렉토리 최상단에 만든다.
+
+   ```javascript
+   module.exports =  {
+       parser:  '@typescript-eslint/parser', 
+       extends:  [
+           'plugin:@typescript-eslint/recommended', 
+           'prettier/@typescript-eslint', 
+           'plugin:prettier/recommended',  
+       ],
+       parserOptions:  {
+       	ecmaVersion:  2018, 
+       	sourceType:  'module', 
+       	ecmaFeatures:  {
+         	jsx:  true,  
+       	},
+       },
+       rules:  {
+       // 추후 .prettierrc.js 파일에서 설정해줄 예정
+       },
+       settings:  {
+         react:  {
+           version:  'detect', 
+         },
+       },
+     };
+   ```
+
+   prettier 옵션들
+
+   ```json
+   {
+     "arrowParens": "avoid", // 화살표 함수 괄호 사용 방식
+     "bracketSpacing": false, // 객체 리터럴에서 괄호에 공백 삽입 여부 
+     "endOfLine": "auto", // EoF 방식, OS별로 처리 방식이 다름 
+     "htmlWhitespaceSensitivity": "css", // HTML 공백 감도 설정
+     "jsxBracketSameLine": false, // JSX의 마지막 `>`를 다음 줄로 내릴지 여부 
+     "jsxSingleQuote": false, // JSX에 singe 쿼테이션 사용 여부
+     "printWidth": 80, //  줄 바꿈 할 폭 길이
+     "proseWrap": "preserve", // markdown 텍스트의 줄바꿈 방식 (v1.8.2)
+     "quoteProps": "as-needed" // 객체 속성에 쿼테이션 적용 방식
+     "semi": true, // 세미콜론 사용 여부
+     "singleQuote": true, // single 쿼테이션 사용 여부
+     "tabWidth": 2, // 탭 너비 
+     "trailingComma": "all", // 여러 줄을 사용할 때, 후행 콤마 사용 방식
+     "useTabs": false, // 탭 사용 여부
+     "vueIndentScriptAndStyle": true, // Vue 파일의 script와 style 태그의 들여쓰기 여부 (v1.19.0)
+     "parser": '', // 사용할 parser를 지정, 자동으로 지정됨
+     "filepath": '', // parser를 유추할 수 있는 파일을 지정
+     "rangeStart": 0, // 포맷팅을 부분 적용할 파일의 시작 라인 지정
+     "rangeEnd": Infinity, // 포맷팅 부분 적용할 파일의 끝 라인 지정,
+     "requirePragma": false, // 파일 상단에 미리 정의된 주석을 작성하고 Pragma로 포맷팅 사용 여부 지정 (v1.8.0)
+     "insertPragma": false, // 미리 정의된 @format marker의 사용 여부 (v1.8.0)
+     "overrides": [ 
+       {
+         "files": "*.json",
+         "options": {
+           "printWidth": 200
+         }
+       }
+     ], // 특정 파일별로 옵션을 다르게 지정함, ESLint 방식 사용
+   }
+   ```
+
+   ![스크린샷 2021-11-01 오후 5.40.18](/Users/colapa/Library/Application Support/typora-user-images/스크린샷 2021-11-01 오후 5.40.18.png)
+
+## 
 
 
 ## Typescript  문법
@@ -623,4 +700,17 @@ function loggingIdentity<Type extends Lengthwise>(arg: Type): Type {
 ### keyof Type Operator, typeof Type Operator
 
 ### Utility Types
+
+#### 참고 블로그 및 사이트
+
+> [tsconfig.json 설정1](https://it-eldorado.tistory.com/128)
+>
+> [tsconfig.json 설정2](https://jsbeginner.tistory.com/entry/CRA-TypeScript%EB%A1%9C-%EC%83%9D%EA%B8%B0%EB%8A%94-tsconfigjson-%EB%9C%AF%EC%96%B4%EB%B3%B4%EA%B8%B0)
+>
+> [eslint, prettier 1](https://velog.io/@_jouz_ryul/CRA%EB%A1%9C-typescript-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+>
+> [eslint, prettier 2](https://velog.io/@miiunii/CRACreate-React-App%EC%9C%BC%EB%A1%9C-Typescript-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+>
+> [타입스크립트 공식 문서](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#the-primitives-string-number-and-boolean)
+
 
