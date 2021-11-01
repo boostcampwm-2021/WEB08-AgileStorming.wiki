@@ -1,6 +1,5 @@
 작성자: 김유석
 
-# Typescript를 적용해보자!
 
 ## Typescript 설정
 
