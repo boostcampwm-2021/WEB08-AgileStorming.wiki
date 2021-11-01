@@ -35,8 +35,21 @@
 <details>
 <summary>펼치기</summary>
 <ul>
-<a href="">제목</a>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/Recoil%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">Recoil을 선택한 이유</a>
 </ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/Typescript%EB%A5%BC-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EC%9E%90!">Typescript를 적용해보자!</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EB%A7%88%EC%9D%B8%EB%93%9C%EB%A7%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AC%EC%A1%B0-%EB%B0%8F-%ED%9D%90%EB%A6%84-%EA%B3%A0%EB%AF%BC">마인드맵 데이터 구조 및 흐름 고민</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EC%9A%B0%EC%95%84%ED%95%9C-%EB%A0%88%EB%94%94%EC%8A%A4-%EC%9A%94%EC%95%BD">우아한 레디스 요약</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%86%8C%EC%8B%B1-%EC%9B%90%EB%A6%AC%EC%99%80-%EA%B5%AC%ED%98%84-%EC%9A%94%EC%95%BD">이벤트 소싱 원리와 구현 요약</a>
+</ul>
+
 </details>
 <h2>📜 스프린트</h2>
 <details>
