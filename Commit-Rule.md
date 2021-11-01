@@ -23,7 +23,7 @@ https://gitmoji.dev/
 ```
 ex)
 
-✨: dummy data upload #222
+✨ dummy data upload #222
 
 explain about commit 
 ```
