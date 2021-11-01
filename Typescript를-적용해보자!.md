@@ -154,6 +154,7 @@
    rules 부분에 Lint할 조건들을 적어주면 된다고 적혀있지만 prettier config를 통해서 바로 formatting으로 해줄 수 있다고 한다.
 
 3. prettier 설정
+
    핵심 prettier 라이브러리인 **prettier**와
    prettier와 충돌을 일으키는 ESLint 규칙들을 비활성화 시키는 config인 **eslint-config-prettier** 그리고
    ESLint 규칙에 따라 작동하게 해주는 플러그인인 **eslint-plugin-prettier** 설치
