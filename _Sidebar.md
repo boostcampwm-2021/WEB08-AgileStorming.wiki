@@ -31,6 +31,13 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/web08/wiki/ERD-Diagram">🛢 ERD Diagram</a>
 </ul>
+<h2>📰 개발 공부</h2>
+<details>
+<summary>펼치기</summary>
+<ul>
+<a href="">제목</a>
+</ul>
+</details>
 <h2>📜 스프린트</h2>
 <details>
 <summary>펼치기</summary>
