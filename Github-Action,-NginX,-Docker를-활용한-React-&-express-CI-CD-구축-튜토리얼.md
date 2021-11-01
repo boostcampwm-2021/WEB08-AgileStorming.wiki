@@ -1,4 +1,4 @@
-# Github Action, NginX, Docker를 활용한 React & express CI/CD 구축 튜토리얼
+(작성자: 김승현)
 
 - 목차
 
