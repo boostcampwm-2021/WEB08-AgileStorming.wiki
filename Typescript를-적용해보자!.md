@@ -227,7 +227,7 @@
    }
    ```
 
-   
+   <img width="863" alt="스크린샷 2021-11-02 오전 9 56 39" src="https://user-images.githubusercontent.com/67942309/139769914-45e0114d-df9a-4a39-a8c7-0d101e677df5.png">
 
 
 ## Typescript  문법
