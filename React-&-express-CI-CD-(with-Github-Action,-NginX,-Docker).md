@@ -1,15 +1,19 @@
 작성자: 김승현
 
 ---
+
 - 목차
 
 1. [CI/CD](#cicd)
 2. [Github Action](#github-action)
 3. [NginX](#nginx)
 4. [Docker](#docker)
-5. [CI/CD 동작 코드](#cicd-동작-코드)
-6. [결론](#결론)
-7. [참조](#참조)
+5. [Docker-Compose](#dockercompose)
+6. [무중단 배포](#무중단-배포)
+7. [목표 프로젝트 구조](#목표-프로젝트-구조)
+8. [CI/CD 동작 코드](#cicd-동작-코드)
+9. [결론](#결론)
+10. [참조](#참조)
 
 ---
 
@@ -147,13 +151,26 @@ jobs:
 
 ### NginX란?
 
-- 정적 파일을 처리하는 HTTP 웹서버 역할
-- 서버에 요청을 보내는 리버스 프록시 역할
+- 특징
+
+  - Event-driven 이면서 비동기 방식(Asynchronous)으로 동작
+  - Single-threaded(worker 프로세스)
+  - Non-blocking
+
+- 정적 파일을 처리하는 정적 웹 서버 역할 - FE
+
+  - 서버렌더링으로 react 정적파일 SPA 라우팅 처리 지원
+  - event-driven 방식으로 트랜잭션 처리, 접속자 많아도 적절히 처리 가능
+  - 포워드 프록시, 캐시 처리 가능
+  - 참조 [#1](https://jacobyu.tistory.com/entry/React-nginx-%EB%B0%B0%ED%8F%AC%EA%B3%BC%EC%A0%95-1-%EC%9D%B4%EC%9C%A0) [#2](http://noartist.com/react-nginx-%EC%97%B0%EA%B2%B0-%EB%B0%A9%EB%B2%95-reverse-proxy%EB%8A%94-%EC%9D%B4%EC%A0%9C-%EA%B7%B8%EB%A7%8C/) [#3](https://kscory.com/dev/nginx/setting)
+
+- 서버에 요청을 보내는 리버스 프록시 역할 - BE
 
   - 리버스 프록시이기에 보안, 로드밸런싱, 캐싱에 유용
   - ![리버스 프록시](https://user-images.githubusercontent.com/37368480/139732708-0f979e0f-30ac-4133-a6c5-2c9209cef5bc.png)
 
 - 설정 파일 양식이 간단해 많은 설정을 쉽게할 수 있음
+- 로드밸런싱을 이용한 무중단 배포 가능
 
 ### 리액트 build 배포를 위한 설정(Window)
 
@@ -185,6 +202,12 @@ location / {
 4. nginX를 실행한다.
 
 - 자세한 사항은 [링크](https://madfishdev.tistory.com/3) 참고
+
+### 리액트 build 배포를 위한 설정(window WSL & linux)
+
+- Docker 명령어에서는 linux 명령어를 사용하기 때문에 Window 사용자도 이 방식을 확인해두는 것이 좋다.
+- [해당 글](https://www.hanumoka.net/2019/12/29/react-20191229-react-nginx-deploy/) 참고
+- wsl에서 systemctl 명령어가 작동하지 않을 시 [참고](https://stackoverflow.com/questions/52197246/system-has-not-been-booted-with-systemd-as-init-system-pid-1-cant-operate)
 
 ## Docker
 
@@ -253,14 +276,36 @@ location / {
 
 ### Dockerfile로 React + Nginx 이미지 만들기
 
-[참조](https://www.hanumoka.net/2020/04/27/docker-20200427-docker-react-nginx/)
+[React와 Nginx를 Dockerizing하는 방법](https://codechacha.com/ko/dockerizing-react-with-nginx/)
+
+- CRA
 
 ```
 npx create-react-app docker-react-ngnix
 ```
 
+- nginx를 설정하기 위한 파일 생성
+  - 프로젝트 폴더에 conf/conf.d/default.conf 폴더에 파일을 생성
+
 ```
-FROM node:12.16.2 as builder
+server {
+  listen 80;
+  location / {
+    root   /usr/share/nginx/html;
+    index  index.html index.htm;
+    try_files $uri $uri/ /index.html;
+  }
+  error_page   500 502 503 504  /50x.html;
+  location = /50x.html {
+    root   /usr/share/nginx/html;
+  }
+}
+```
+
+- Dockerfile
+
+```
+FROM node:14.16.0 as builder
 
 # 작업 폴더를 만들고 npm 설치
 RUN mkdir /usr/src/app
@@ -268,13 +313,13 @@ WORKDIR /usr/src/app
 ENV PATH /usr/src/app/node_modules/.bin:$PATH
 COPY package.json /usr/src/app/package.json
 RUN npm install --silent
-RUN npm install react-scripts@3.4.1 -g --silent
+RUN npm install react-scripts@2.1.3 -g --silent
 
 # 소스를 작업폴더로 복사하고 빌드
 COPY . /usr/src/app
 RUN npm run build
 
-FROM nginx:latest
+FROM nginx:1.13.9-alpine
 # nginx의 기본 설정을 삭제하고 앱에서 설정한 파일을 복사
 RUN rm -rf /etc/nginx/conf.d
 COPY conf /etc/nginx
@@ -287,16 +332,41 @@ EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
 ```
 
+- 실행
+
 ```
-docker build -f Dockerfile-prod -t docker-react-ngnix
+docker build -f Dockerfile -t docker-react-ngnix
 docker run -it -p 80:80 docker-react-ngnix
 ```
 
-새로운 터미널에서 잘 실행 중인지 확인
+- 새로운 터미널에서 잘 실행 중인지 확인
 
 ```
 docker ps
 ```
+
+- login 관련 에러 발생 시
+
+```
+$ docker run -it -p 80:80 docker-react-ngnix
+Unable to find image 'docker-react-ngnix:latest' locally
+docker: Error response from daemon: pull access denied for docker-react-ngnix, repository does not exist or may require 'docker login': denied: requested access to the resource is denied.
+```
+
+- 해당 경우
+  1. docker login 
+  2. 이미지 이름을 `{유저명}/이미지이름`으로 수정해준다.
+
+```
+docker image tag {이미지} {내 유저명}/{이미지}
+docker image tag docker-react-ngnix yourUserName/docker-react-ngnix
+```
+
+## Docker-Compose
+
+## 무중단 배포
+
+## 목표 프로젝트 구조
 
 ## CI/CD 동작 코드
 
@@ -312,3 +382,4 @@ docker ps
 - [React를 Nginx웹 서버에 배포하기](https://www.hanumoka.net/2019/12/29/react-20191229-react-nginx-deploy/)
 - [[Docker] 개념 정리 및 사용방법까지](https://cultivo-hy.github.io/docker/image/usage/2019/03/14/Docker%EC%A0%95%EB%A6%AC/)
 - [도커에서 Container 포트와 Host 포트의 개념](https://blog.naver.com/PostView.nhn?isHttpsRedirect=true&blogId=alice_k106&logNo=220278762795)
+
