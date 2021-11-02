@@ -227,7 +227,7 @@
    }
    ```
 
-   ![스크린샷 2021-11-01 오후 5.40.18](/Users/colapa/Library/Application Support/typora-user-images/스크린샷 2021-11-01 오후 5.40.18.png)
+   
 
 
 ## Typescript  문법
