@@ -94,6 +94,13 @@
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C">1주차 기획 발표</a>
 </ul>
 </details>
+<h2>🎈 피어세션</h2>
+<details>
+<summary>펼치기</summary>
+<ul>
+<a href="링크">제목</a>
+</ul>
+</details>
 <h2>🌞 팀 회고</h2>
 <details>
 <summary>펼치기</summary>
