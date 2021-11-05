@@ -100,9 +100,6 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-05%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">[11/05] 피어세션</a>
 </ul>
-<ul>
-<a href="링크">제목</a>
-</ul>
 </details>
 <h2>🌞 팀 회고</h2>
 <details>
