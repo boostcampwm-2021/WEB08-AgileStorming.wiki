@@ -76,6 +76,10 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B10-29%5D-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C-%ED%8C%8C%ED%8A%B8-%EB%B6%84%EB%B0%B0">[10/29] 개발문서 파트분배 회의</a>
 </ul>
+
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-05%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">[11/05] 피어세션</a>
+</ul>
 </details>
 <h2>💬 멘토링</h2>
 <details>
