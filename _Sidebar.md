@@ -54,8 +54,6 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/React-&-express-CI-CD-(with-Github-Action,-NginX,-Docker)">React & express CI/CD (with Github Action, NginX, Docker)</a>
 </ul>
-</details>
-
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EB%A7%88%EC%9D%B8%EB%93%9C%EB%A7%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84">마인드맵 데이터베이스 설계</a>
 </ul>
@@ -68,6 +66,8 @@
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98-(21.11.01)">2주차 스프린트 계획 회의</a>
 </ul>
 </details>
+
+
 <h2>💬 회의록</h2>
 <details>
 <summary>펼치기</summary>
@@ -84,6 +84,8 @@
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B10-29%5D-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C-%ED%8C%8C%ED%8A%B8-%EB%B6%84%EB%B0%B0">[10/29] 개발문서 파트분배 회의</a>
 </ul>
 </details>
+
+
 <h2>💬 멘토링</h2>
 <details>
 <summary>펼치기</summary>
@@ -94,6 +96,8 @@
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-3%5D-%EB%A9%98%ED%86%A0%EB%A7%81">[11/03] 멘토링</a>
 </ul>
 </details>
+
+
 <h2>💻 데모</h2>
 <details>
 <summary>펼치기</summary>
@@ -104,6 +108,8 @@
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C">2주차 데모 발표</a>
 </ul>
 </details>
+
+
 <h2>🎈 피어세션</h2>
 <details>
 <summary>펼치기</summary>
@@ -111,6 +117,8 @@
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-05%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">[11/05] 피어세션</a>
 </ul>
 </details>
+
+
 <h2>🌞 팀 회고</h2>
 <details>
 <summary>펼치기</summary>
