@@ -31,6 +31,8 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/web08/wiki/ERD-Diagram">🛢 ERD Diagram</a>
 </ul>
+
+
 <h2>📰 개발 공부</h2>
 <details>
 <summary>펼치기</summary>
@@ -53,6 +55,12 @@
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/React-&-express-CI-CD-(with-Github-Action,-NginX,-Docker)">React & express CI/CD (with Github Action, NginX, Docker)</a>
 </ul>
 </details>
+
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EB%A7%88%EC%9D%B8%EB%93%9C%EB%A7%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84">마인드맵 데이터베이스 설계</a>
+</ul>
+</details>
+
 <h2>📜 스프린트</h2>
 <details>
 <summary>펼치기</summary>
