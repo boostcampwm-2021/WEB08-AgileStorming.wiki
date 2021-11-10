@@ -99,7 +99,7 @@
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-3%5D-%EB%A9%98%ED%86%A0%EB%A7%81">[11/03] 멘토링</a>
 </ul>
 <ul>
-<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-10%5D-%EB%A9%98%ED%86%A0%EB%A7%81">[11/03] 멘토링</a>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-10%5D-%EB%A9%98%ED%86%A0%EB%A7%81">[11/10] 멘토링</a>
 </ul>
 </details>
 
