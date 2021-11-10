@@ -98,6 +98,9 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-3%5D-%EB%A9%98%ED%86%A0%EB%A7%81">[11/03] 멘토링</a>
 </ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-10%5D-%EB%A9%98%ED%86%A0%EB%A7%81">[11/03] 멘토링</a>
+</ul>
 </details>
 
 
@@ -135,5 +138,4 @@
 <h2>
 <a href="https://www.notion.so/36ec8ce73fc843be9b17b5c1dd4bd119?v=ee373163f79f4de4ae7d310a0e9aa703">☀️ 일간 스크럼</a>
 </h2>
-
 
