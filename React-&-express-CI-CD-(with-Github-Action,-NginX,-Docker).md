@@ -7,13 +7,14 @@
 1. [CI/CD](#cicd)
 2. [Github Action](#github-action)
 3. [NginX](#nginx)
-4. [Docker](#docker)
-5. [Docker-Compose](#dockercompose)
-6. [무중단 배포](#무중단-배포)
-7. [목표 프로젝트 구조](#목표-프로젝트-구조)
-8. [CI/CD 동작 코드](#cicd-동작-코드)
-9. [결론](#결론)
-10. [참조](#참조)
+4. [PM2](#pm2)
+5. [Docker](#docker)
+6. [Docker-Compose](#dockercompose)
+7. [무중단 배포](#무중단-배포)
+8. [목표 프로젝트 구조](#목표-프로젝트-구조)
+9. [CI/CD 동작 코드](#cicd-동작-코드)
+10. [결론](#결론)
+11. [참조](#참조)
 
 ---
 
@@ -209,6 +210,28 @@ location / {
 - [해당 글](https://www.hanumoka.net/2019/12/29/react-20191229-react-nginx-deploy/) 참고
 - wsl에서 systemctl 명령어가 작동하지 않을 시 [참고](https://stackoverflow.com/questions/52197246/system-has-not-been-booted-with-systemd-as-init-system-pid-1-cant-operate)
 
+## PM2
+
+- [공식 홈페이지](https://pm2.keymetrics.io/)
+- ADVANCED, PRODUCTION `PROCESS MANAGER` FOR NODE.JS
+- PM2 is a daemon process manager that will help you manage and keep your application online 24/7
+
+### 장점
+
+- 서비스 제공 도중 서버가 중지되는 것 방지(Node는 본디 단일 스레드라 예외처리 실패 시 어플리케이션 죽음)
+- 싱글 스레드 기반인 Node.js에서 멀티 코어 / 하이퍼 스레딩을 사용할 수 있게 함
+- 로드밸런싱, 스케일 업/다운 구현 가능
+
+### 유용한 옵션
+
+- `--watch` : PM2가 실행된 프로젝트의 변경사항을 감지하여 서버를 자동 리로드
+- `-i max(코어개수)` : Node.js의 싱글 스레드를 보완하기 위한 클러스터(Cluster) 모드
+- `pm2 monit` : 실행된 PM2 프로세스 모니터링
+
+### 추가 학습
+
+- [PM2를 활용한 Node.js 무중단 서비스하기](https://engineering.linecorp.com/ko/blog/pm2-nodejs/)
+
 ## Docker
 
 ### Docker란?
@@ -354,7 +377,7 @@ docker: Error response from daemon: pull access denied for docker-react-ngnix, r
 ```
 
 - 해당 경우
-  1. docker login 
+  1. docker login
   2. 이미지 이름을 `{유저명}/이미지이름`으로 수정해준다.
 
 ```
@@ -362,13 +385,167 @@ docker image tag {이미지} {내 유저명}/{이미지}
 docker image tag docker-react-ngnix yourUserName/docker-react-ngnix
 ```
 
+### [Dokcer 컨테이너에 데이터 저장](https://www.daleseo.com/docker-volumes-bind-mounts/)
+
+- 볼륨 데이터란?
+  - 도커는 컨테이너는 독립적인 저장소를 가지며 컨테이너 내부에 저장되는 데이터는 컨테이너가 삭제되었을 경우 함께 사라진다. (휘발성)
+  - 컨테이너가 실행 중에 작성 혹은 수정된 파일을 이전 컨테이너가 삭제되더라도 새로운 버전의 컨테이너에서 사용할 수 있도록 따로 분리하여 관리하는 저장소
+  - 컨테이너끼리 데이터를 공유할 떄 사용할 수도 있음
+- 마운트란?
+  - 볼륨을 컨테이너에 연결시키는 것
+  - 여러 개의 컨테이너가 하나의 볼륨에 접근 가능(데이터 공유)
+  - docker run 커맨드로 컨테이너를 실행할 때 -v 옵션을 사용하여 진행한다.
+  - 볼륨 생성 방식, 바인드 마운트 방식이 있다.
+  - ![volume_mount](https://user-images.githubusercontent.com/37368480/140637268-5bcc63af-f5cb-44e3-9a59-d7eaa05c4781.png)
+- 볼륨 생성 방식 (Type: "volume")
+  - 볼륨을 생성하여 마운트
+  1. `docker volume create 볼륨이름`
+  2. `docker run -v 볼륨_이름:컨테이너_경로`
+- 바인드 마운트 방식 (Type: "bind")
+  - 특정 경로를 컨테이너로 바로 마운트
+  1. `docker run -v `호스트*경로`:컨테이너*경로`
+- 볼륨 vs 바인드 마운트
+  - 볼륨을 사용하는 것이 권장된다고 한다. 볼륨은 Docker에서 마운트 포인트를 관리해준다.
+  - 일단 볼륨은 저장소를 만들어 도커 영역 내에서 관리할 수 있는 것, 바인드 마운트는 그런 기능 없이 단순히 파일시스템 디렉토리에 연결하는 것... 이라고 이해하였음 [참조](https://boying-blog.tistory.com/31)
+  - 구체적으로는 경험해봐야 이해할 수 있을 듯
+
 ## Docker-Compose
 
+### Compose란?
+
+[공식문서](https://docs.docker.com/compose/compose-file/)
+
+- docker-compose는 컨테이너를 만드는 도구 (Dockerfile은 이미지를 만드는 도구)
+- 복수 개의 컨테이너를 실행시키는 도커 애플리케이션을 정의 하기 위한 툴이다.
+- Compose를 사용하면 yaml 파일을 사용하여 서비스를 구성한 후 single command를 사용하여 모든 서비스를 시작할 수 있다.
+
+### 기본적으로 3스텝의 프로세스로 진행
+
+1. 어디에서나 재사용할 수 있는 Dockerfile 정의
+2. docker-compose.yml에서 앱을 구성할 수 있는 서비스를 정의하여 단 하나의 환경에서 실행할 수 있게 함
+3. docker-compose up 명령어를 실행하여 Compose를 시작시키고 전체 앱을 실행시킴
+
+### 특징
+
+1. 단일 호스트에 여러 개의 격리된 환경(컨테이너) 실행
+2. 컨테이너를 만들 떄 볼륨 데이터를 보존함
+3. 설정을 캐싱해 놓은 후 변경되지 않은 컨테이너는 재사용,변경된 컨테이너만 다시 작성
+4. Compose files에서 변수 설정을 지원하여 다양한 환경에서 적용할 수 있음
+
+### [React App Compose 예시](https://medium.com/sjk5766/create-react-app-docker-compose-%EA%B5%AC%EC%84%B1-b01e1219d14e)
+
+- 이런 명령어 대신
+
+```
+docker run -v ./web/nginx.conf:/etc/nginx/nginx.conf -p 80:80
+docker run -v ./client:/app -P
+.. 이외 많은 명령어 실행
+```
+
+- 이렇게 yaml 파일 작성 후
+
+```
+version: '3.3'
+
+services:
+  web:
+    image: nginx:latest
+    container_name: web
+    restart: "on-failure"
+    ports:
+      - 80:80
+    volumes:
+      - ./web/nginx.conf:/etc/nginx/nginx.conf
+  client:
+    build:
+      context: ./client
+    container_name: client
+    restart: "on-failure"
+    expose:
+      - 3000
+    volumes:
+      - './client:/app'
+      - '/app/node_modules'
+    environment:
+      - NODE_ENV=development
+      - CHOKIDAR_USEPOLLING=true
+    stdin_open: true
+    tty: true
+```
+
+- 실행! 참 쉽죠?
+
+```
+docker-compose up -d --build
+```
+
 ## 무중단 배포
+
+- 무중단 배포에는 4가지가 있고 이 중 2가지가 대표적이다. [참고](https://wonit.tistory.com/330)
+
+### 1. Rolling Deployment
+
+- 배포된 서버를 한 대씩 순차적으로 연결을 끊어가며 구버전에서 새 버전으로 교체하는 방식
+- 장점: 자원을 그대로 유지하고 무중단 배포가 가능하다.
+- 단점: 업데이트 도중 서버를 끊어야 하기 때문에 서버 과부하가 생긴다, 롤백이 힘들다.
+- ![Rolling Deployment](https://user-images.githubusercontent.com/37368480/140646859-4031fa4d-7c7a-4e63-9095-b5f90e3442a5.png)
+
+### 2. Blue-Green Deployment
+
+- Rolling update의 단점을 보완하는 방법
+
+1. 서버를 그대로 본떠 새롭게 만든 후 버전 업그레이드를 한다.
+2. 기존 연결을 새로운 서버의 연결로 변경한다. 이후 기존 서버는 삭제한다.
+
+- 장점: 과부하가 일어나지 않는다.
+- 단점: 기존 서버와 동일한 서버 그룹을 생성해야 하기 때문에 비용적 제약이 생긴다.
+  - 물리적 서버를 이용해 확장하기 위해서는 2배의 비용이 요구되기 때문에 쉽게 인스턴스를 생성/삭제 할 수 있는 클라우드 환경/Docker 등 가상환경에서 진행하는 것이 좋다.
+- ![Blue-Green Deployment](https://user-images.githubusercontent.com/37368480/140646883-8f5d7dcf-c324-49f7-9fde-e46937a49eac.png)
 
 ## 목표 프로젝트 구조
 
 ## CI/CD 동작 코드
+
+### [CI/CD 액션](<(https://aerocode.net/375#ci/cd)>)
+
+### [공식문서](https://docs.docker.com/compose/production/)
+
+```
+Running Compose on a single server
+You can use Compose to deploy an app to a remote Docker host by setting the DOCKER_HOST, DOCKER_TLS_VERIFY, and DOCKER_CERT_PATH environment variables appropriately.
+
+Once you’ve set up your environment variables, all the normal docker-compose commands work with no further configuration.
+```
+
+[이미지 사용 방식]
+
+1. react build image를 만들어 docker hub 에 올리고 `remote`에서 해당 image를 사용하는 방식
+   -> CI에서 test로 잘 돌아가는지 확인 후 hub에 배포 후 CD에서 compose 실행 후 테스트?
+2. `remote`로 build 파일을 업데이트해주고 직접 이미지를 만드는 방식
+   -> CI에서 build 보내는 액션 확인 후 CD에서 compose 실행 후 잘 돌아가는지 확인?
+
+### on release CI 코드 작성
+
+- [Docker compose Test](https://faun.pub/building-a-ci-cd-pipeline-with-github-actions-and-docker-part-1-a9d8709c31fb)
+
+### pushed release CD 코드 작성
+
+- [nginx-docker-react 참고1](https://velog.io/@wmc1415/docker를-이용한-react-앱-배포)
+- [nginx-docker-react 참고2](#https://medium.com/sjk5766/docker-compose로-localhost-nginx-리버스-프록시-구성-8214d41a94fc)
+
+- HTTPS?
+
+### 삽질
+
+- [nginx docker upstram 502 bad gate](https://stackoverflow.com/questions/38346847/nginx-docker-container-502-bad-gateway-response)
+- ![container_flow](https://user-images.githubusercontent.com/37368480/140664595-7c4e90a3-3872-4e17-a952-22969c4e0906.png)
+- remote IP / DNS / Host newworking 등으로 해결
+
+### Docker Registry
+
+- [참고](https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html)
+- ![Docker Registry](https://user-images.githubusercontent.com/37368480/140715334-a865dc50-3427-49b8-a885-de3fa6a76a62.png)
+- ![도커 이미지 이름](https://user-images.githubusercontent.com/37368480/140715522-3e0faba5-f098-481b-ac67-fa7bc43db766.png)
 
 ## 결론
 
@@ -379,7 +556,9 @@ docker image tag docker-react-ngnix yourUserName/docker-react-ngnix
 - [Github Action 빠르게 시작하기](https://jonnung.dev/devops/2020/01/31/github_action_getting_started/)
 - [NGINX란?](https://medium.com/@su_bak/nginx-nginx%EB%9E%80-cf6cf8c33245)
 - [NGINX 파일 HOSTING 하기(on Windows)](https://madfishdev.tistory.com/3)
+- [[Node.js] PM2 소개와 설치 및 사용법](https://hellominchan.tistory.com/11)
 - [React를 Nginx웹 서버에 배포하기](https://www.hanumoka.net/2019/12/29/react-20191229-react-nginx-deploy/)
 - [[Docker] 개념 정리 및 사용방법까지](https://cultivo-hy.github.io/docker/image/usage/2019/03/14/Docker%EC%A0%95%EB%A6%AC/)
 - [도커에서 Container 포트와 Host 포트의 개념](https://blog.naver.com/PostView.nhn?isHttpsRedirect=true&blogId=alice_k106&logNo=220278762795)
-
+- [[도커] Docker Compose란?](https://scarlett-dev.gitbook.io/all/docker/untitled)
+- [Docker 컨테이너에 데이터 저장 (볼륨/바인드 마운트)](https://www.daleseo.com/docker-volumes-bind-mounts/)
