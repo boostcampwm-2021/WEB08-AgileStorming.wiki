@@ -57,6 +57,7 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EB%A7%88%EC%9D%B8%EB%93%9C%EB%A7%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84">마인드맵 데이터베이스 설계</a>
 </ul>
+<ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EB%AC%BC-%EC%83%90-%ED%8B%88-%EC%97%86%EB%8A%94-%EB%A6%B0%ED%8A%B8-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0">물 샐 틈 없는 린트 설정하기</a>
 </ul>
 </details>
