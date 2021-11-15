@@ -60,6 +60,9 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EB%AC%BC-%EC%83%90-%ED%8B%88-%EC%97%86%EB%8A%94-%EB%A6%B0%ED%8A%B8-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0">물 샐 틈 없는 린트 설정하기</a>
 </ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/Loadable-Components/%EB%AC%BC-%EC%83%90-%ED%8B%88-%EC%97%86%EB%8A%94-%EB%A6%B0%ED%8A%B8-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0">Loadable components</a>
+</ul>
 </details>
 
 <h2>📜 스프린트</h2>
