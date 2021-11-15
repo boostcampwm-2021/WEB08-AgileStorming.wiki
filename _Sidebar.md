@@ -29,9 +29,14 @@
 <a href="https://www.figma.com/file/2q8KexaWzWsfdptQfBviLX/AgileStorming">🎀 피그마</a>
 </ul>
 <ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/ER-Diagram">🛢 ER Diagram</a>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/ER-Diagram">🛢 ERD</a>
 </ul>
-
+<ul>
+<a href="https://docs.google.com/spreadsheets/d/1pYbjgkuRdAL2juaMyMAYzO56XNddkIScgH8Sp-mtD7o/edit#gid=0">🔔 Socket Event</a>
+</ul>
+<ul>
+<a href="https://documenter.getpostman.com/view/15186768/UVC8Dmdm">📋 API</a>
+</ul>
 
 <h2>📰 개발 공부</h2>
 <details>
