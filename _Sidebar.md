@@ -150,6 +150,9 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-19%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">[11/19] 피어세션</a>
 </ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%5B11-26%5D-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">[11/26] 피어세션</a>
+</ul>
 </details>
 
 
