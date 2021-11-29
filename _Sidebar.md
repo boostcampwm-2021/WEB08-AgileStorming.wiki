@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/boostcampwm-2021/web08/wiki">🎈 WEB08 - AgileStorming</a></h1>
+<h1><a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EC%95%A0%EC%9E%90%EC[…]%E2%80%8D%F0%9F%91%A8%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6">🎈 WEB08 - AgileStorming</a></h1>
 <h2> 🔒 규칙 </h2>
 <ul>
 <a href="https://github.com/boostcampwm-2021/web08/wiki/Ground-Rule">Ground Rule</a>
