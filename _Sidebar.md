@@ -1,23 +1,4 @@
 <h1><a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki">🎈 WEB08 - AgileStorming</a></h1>
-<h2> 🔒 규칙 </h2>
-<ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/Ground-Rule">Ground Rule</a>
-</ul>
-<ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/Naming-Convention">Naming Convention</a>
-</ul>
-<ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/Issue-Rule">Issue</a>
-</ul>
-<ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/Commit-Rule">Commit</a>
-</ul>
-<ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/Pull-Request-Rule">Pull Request</a>
-</ul>
-<ul>
-<a href="https://github.com/boostcampwm-2021/web08/wiki/Branch">Branch</a>
-</ul>
 <h2>🛠 설계</h2>
 <ul>
 <a href="https://docs.google.com/spreadsheets/d/1OVi6fjFgQ8Pn-q-Mb5ZRSB4xBjd0Dcyfu4gJRR42esU/edit">📝 백로그</a>
@@ -39,8 +20,6 @@
 </ul>
 
 <h2>📰 개발 공부</h2>
-<details>
-<summary>펼치기</summary>
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/Recoil%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">Recoil을 선택한 이유</a>
 </ul>
@@ -71,8 +50,28 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%B8%B0%EB%8A%A5-%EA%B8%B0%ED%9A%8D%EB%B6%80%ED%84%B0-%EA%B5%AC%ED%98%84%EA%B9%8C%EC%A7%80">히스토리 기능 기획부터 구현까지</a>
 </ul>
+<h2> 🔒 규칙 </h2>
+<details>
+<summary>펼치기</summary>
+<ul>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Ground-Rule">Ground Rule</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Naming-Convention">Naming Convention</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Issue-Rule">Issue</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Commit-Rule">Commit</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Pull-Request-Rule">Pull Request</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/web08/wiki/Branch">Branch</a>
+</ul>
 </details>
-
 <h2>📜 스프린트</h2>
 <details>
 <summary>펼치기</summary>
