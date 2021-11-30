@@ -68,6 +68,9 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/Loadable-Components/%EB%AC%BC-%EC%83%90-%ED%8B%88-%EC%97%86%EB%8A%94-%EB%A6%B0%ED%8A%B8-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0">Loadable components</a>
 </ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%B8%B0%EB%8A%A5-%EA%B8%B0%ED%9A%8D%EB%B6%80%ED%84%B0-%EA%B5%AC%ED%98%84%EA%B9%8C%EC%A7%80">히스토리 기능 기획부터 구현까지</a>
+</ul>
 </details>
 
 <h2>📜 스프린트</h2>
