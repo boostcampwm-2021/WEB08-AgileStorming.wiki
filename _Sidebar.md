@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki">🎈 WEB08 - AgileStorming</a></h1>
+<h1><a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki">🎈 AgileStorming</a></h1>
 <h2>🛠 설계</h2>
 <ul>
 <a href="https://docs.google.com/spreadsheets/d/1OVi6fjFgQ8Pn-q-Mb5ZRSB4xBjd0Dcyfu4gJRR42esU/edit">📝 백로그</a>
