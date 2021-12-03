@@ -180,7 +180,7 @@
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">5주차 회고</a>
 </ul>
 <ul>
-<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/6%EC%A3%BC%EC%B0%A8-%EB%B0%8F-%EC%B5%9C%EC%A2%85-%ED%9A%8C%EA%B3%A0">5주차 회고</a>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/6%EC%A3%BC%EC%B0%A8-%EB%B0%8F-%EC%B5%9C%EC%A2%85-%ED%9A%8C%EA%B3%A0">6주차 및 최종 회고</a>
 </ul>
 </details>
 <h2>
