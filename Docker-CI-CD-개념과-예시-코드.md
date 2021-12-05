@@ -11,9 +11,7 @@
 5. [Docker](#docker)
 6. [Docker-Compose](#docker-compose)
 7. [무중단 배포](#무중단-배포)
-8. [목표 프로젝트 구조](#목표-프로젝트-구조)
-9. [CI/CD 동작 코드](#cicd-동작-코드)
-10. [결론](#결론)
+8. [CI/CD 액션](#cicd-액션)
 11. [참조](#참조)
 
 ---
@@ -502,11 +500,7 @@ docker-compose up -d --build
   - 물리적 서버를 이용해 확장하기 위해서는 2배의 비용이 요구되기 때문에 쉽게 인스턴스를 생성/삭제 할 수 있는 클라우드 환경/Docker 등 가상환경에서 진행하는 것이 좋다.
 - ![Blue-Green Deployment](https://user-images.githubusercontent.com/37368480/140646883-8f5d7dcf-c324-49f7-9fde-e46937a49eac.png)
 
-## 목표 프로젝트 구조
-
-## CI/CD 동작 코드
-
-### [CI/CD 액션](<(https://aerocode.net/375#ci/cd)>)
+## [CI/CD 액션](<(https://aerocode.net/375#ci/cd)>)
 
 ### [공식문서](https://docs.docker.com/compose/production/)
 
@@ -546,8 +540,6 @@ Once you’ve set up your environment variables, all the normal docker-compose c
 - [참고](https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html)
 - ![Docker Registry](https://user-images.githubusercontent.com/37368480/140715334-a865dc50-3427-49b8-a885-de3fa6a76a62.png)
 - ![도커 이미지 이름](https://user-images.githubusercontent.com/37368480/140715522-3e0faba5-f098-481b-ac67-fa7bc43db766.png)
-
-## 결론
 
 ## 참조
 
