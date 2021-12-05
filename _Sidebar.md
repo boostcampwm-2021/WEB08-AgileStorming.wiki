@@ -36,7 +36,7 @@
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%86%8C%EC%8B%B1-%EC%9B%90%EB%A6%AC%EC%99%80-%EA%B5%AC%ED%98%84-%EC%9A%94%EC%95%BD">이벤트 소싱 원리와 구현 요약</a>
 </ul>
 <ul>
-<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/React-&-express-CI-CD-(with-Github-Action,-NginX,-Docker)">React & express CI/CD (with Github Action, NginX, Docker)</a>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/Docker-CI-CD-%EA%B0%9C%EB%85%90%EA%B3%BC-%EC%98%88%EC%8B%9C-%EC%BD%94%EB%93%9C">Docker CI/CD 개념과 예시 코드</a>
 </ul>
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EB%A7%88%EC%9D%B8%EB%93%9C%EB%A7%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84">마인드맵 데이터베이스 설계</a>
