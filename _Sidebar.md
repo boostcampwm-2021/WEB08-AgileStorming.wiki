@@ -135,10 +135,22 @@
 <details>
 <summary>펼치기</summary>
 <ul>
-<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C">1주차 기획 발표</a>
+<a href="https://youtu.be/dQBu_paYQ0Q">6주차 최종 데모 영상</a>
 </ul>
 <ul>
-<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C">2주차 데모 발표</a>
+<a href="https://youtu.be/CbKCnh2DSJU">5주차 데모 영상</a>
+</ul>
+<ul>
+<a href="https://youtu.be/GCNZC2t0-fE">4주차 데모 영상</a>
+</ul>
+<ul>
+<a href="https://youtu.be/lMi9JoO1v4c">3주차 데모 영상</a>
+</ul>
+<ul>
+<a href="https://youtu.be/nsw4rvJJ6OE">2주차 데모 영상</a>
+</ul>
+<ul>
+<a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C">1주차 기획 피드백</a>
 </ul>
 </details>
 
