@@ -50,6 +50,7 @@
 <ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%B8%B0%EB%8A%A5-%EA%B8%B0%ED%9A%8D%EB%B6%80%ED%84%B0-%EA%B5%AC%ED%98%84%EA%B9%8C%EC%A7%80">히스토리 기능 기획부터 구현까지</a>
 </ul>
+<ul>
 <a href="https://github.com/boostcampwm-2021/WEB08-AgileStorming/wiki/%EC%95%84%ED%86%A0%EB%AF%B9%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9%EA%B8%B0">아토믹 패턴 적용기</a>
 </ul>
 
